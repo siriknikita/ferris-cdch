@@ -1,8 +1,9 @@
 //! # Ferris — canonical CDCH for Rust
 //!
 //! `ferris-cdch` is the stable public API of Project Ferris, a validated Rust
-//! implementation of Muzyka's canonical CDCH (cumulative directional colour
-//! histogram) algorithm. The reference definition is the original JavaScript
+//! implementation of Muzyka's canonical CDCH (circular distributed cumulative
+//! histogram) algorithm of Melnyk and Muzyka (WSEAS Trans. Signal Process. 21, 2025,
+//! <https://doi.org/10.37394/232014.2025.21.17>). The reference definition is the original JavaScript
 //! `ip-1.js` (SHA-256 [`CANONICAL_SHA256`]); the implementation underneath
 //! (`cdch-core`) reproduces it **bit for bit**, including JavaScript `Math.round`
 //! semantics, the V8 trigonometric values, the radius limit equal to the image

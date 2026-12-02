@@ -1,8 +1,10 @@
 # Ferris — notes for Claude Code
 
-Rust implementation of Muzyka's CDCH that must stay **bit-for-bit identical** to the
-canonical JavaScript `oracle/ip-1.js`. Public API: `crates/ferris-cdch`. Consumer
-application (separate repo, sibling directory): `../cdch-research-studio`.
+Rust implementation of Muzyka's CDCH (circular distributed cumulative histogram; Melnyk
+and Muzyka, WSEAS Trans. Signal Process. 21 (2025), doi:10.37394/232014.2025.21.17) that
+must stay **bit-for-bit identical** to the canonical JavaScript `oracle/ip-1.js`. Public
+API: `crates/ferris-cdch`. Consumer application (separate repo, sibling directory):
+`../cdch-research-studio`.
 
 ## Invariants (do not break)
 - Never change computed values silently. Any output change for any input = breaking

@@ -1,7 +1,9 @@
 # Ferris — canonical CDCH in Rust
 
-Ferris is a reusable Rust library that computes the **CDCH** (cumulative directional
-colour histogram) exactly as Muzyka's original JavaScript does (`oracle/ip-1.js`,
+Ferris is a reusable Rust library that computes the **CDCH** (circular distributed
+cumulative histogram, introduced by Melnyk and Muzyka in
+[WSEAS Transactions on Signal Processing 21 (2025)](https://doi.org/10.37394/232014.2025.21.17))
+exactly as Muzyka's original JavaScript does (`oracle/ip-1.js`,
 SHA-256 `110732b48bc6e8b2d5167eec30f7277245913bed98b9baaa3c65c0c22aab44d8`). Bit for bit.
 
 It exists so that CDCH research is not limited by the speed of the original browser
