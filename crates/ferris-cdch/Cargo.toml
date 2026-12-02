@@ -1,6 +1,6 @@
 [package]
 name = "ferris-cdch"
-description = "Ferris: the stable public Rust API for canonical CDCH (cumulative directional colour histogram) computation"
+description = "Ferris: the stable public Rust API for canonical CDCH (circular distributed cumulative histogram) computation"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

@@ -1,6 +1,6 @@
 [package]
 name = "cdch-core"
-description = "Validated Rust implementation of Muzyka's canonical CDCH (cumulative directional colour histogram) computation"
+description = "Validated Rust implementation of Muzyka's canonical CDCH (circular distributed cumulative histogram) computation"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
